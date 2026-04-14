@@ -1,16 +1,26 @@
-## Hi there 👋
+# Olá, eu sou a Thaynara 👋
 
-<!--
-**Thaynara19/Thaynara19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Analista de Sistemas formada em 2019  
+📍 Aparecida de Goiânia - GO  
 
-Here are some ideas to get you started:
+Atualmente estou em transição profissional para a área de **Banco de Dados**, desenvolvendo habilidades práticas em SQL, modelagem de dados e fundamentos de Administração de Banco de Dados (DBA).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Minha experiência profissional sempre esteve ligada à organização de informações, rotinas administrativas e utilização de sistemas corporativos, o que despertou meu interesse pela área de dados e tecnologia.
+
+## 🚀 Em desenvolvimento
+- SQL
+- Modelagem de Dados
+- Administração de Banco de Dados
+- Git e GitHub
+
+## 📚 Objetivo profissional
+Construir carreira na área de Tecnologia atuando com:
+- Banco de Dados
+- Suporte a Sistemas
+- Administração DBA (nível inicial)
+
+## 📂 Projetos
+Este GitHub registra minha evolução prática através de estudos, projetos e laboratórios técnicos.
+
+## 📫 Contato
+📧 thaynaraalves1915@gmail.com
